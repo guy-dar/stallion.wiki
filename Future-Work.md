@@ -3,9 +3,20 @@
 * **Code review**: Scan code for bugs. 
 * **Code style**: Fix deviations from PDF.js code style.
 * **Code organization**: Make informed choices regarding function placement (e.g., whether HeuristicsHelper should be a class, or just a bunch of functions). 
-* **jQuery**:Consider alleviating jQuery support depending on the performance and compatability penalty that it incurs.
+* **jQuery**:Consider alleviating jQuery support depending on the performance and compatibility penalty that it incurs.
 * **Documentation**: Add documentation to code.
 * **Code seperation**: Make Stallion code as separate as possible from PDF.js code.
+
+### User
+* **Browser compatibility**: Checking Stallion on different browsers, including old browsers (only those supported by PDF.js).
+* **Verbosity**: Increase Stallion's verbosity especially in failure and non-"happy flow" scenarios (word not found, add loading icon while waiting for responses).
+* **Mobile browsers**: Adjusting Stallion for mobile devices
+* **User Documentation**: Elaborate more on GitHub Pages for users and Wiki. Expand [FAQ](https://github.com/guyd1995/Stallion/wiki/Frequently-Asked-Questions).
+
+## Design
+* **CSS code review**: Check CSS (browser compatibility and "good practice"). Same as with javascript.
+* **GitHub Pages design**: Improve design.
+* **Peekbox design**: Make peekbox prettier :)
 
 ### Heuristics 
 * **New methods**: Consider new methods for heristics-based decisions.
