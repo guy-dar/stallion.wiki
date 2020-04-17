@@ -2,7 +2,7 @@
 * **Asynchronity**: Make sure that the code is as asynchronous as possible. 
 * **Code review**: Scan code for bugs. 
 * **Code style**: Fix deviations from PDF.js code style.
-* ** Code organization**: Make informed choices regarding function placement (e.g., whether HeuristicsHelper should be a class, or just a bunch of functions). 
+* **Code organization**: Make informed choices regarding function placement (e.g., whether HeuristicsHelper should be a class, or just a bunch of functions). 
 * **jQuery**:Consider alleviating jQuery support depending on the performance and compatability penalty that it incurs.
 * **Documentation**: Add documentation to code.
 * **Code seperation**: Make Stallion code as separate as possible from PDF.js code.
